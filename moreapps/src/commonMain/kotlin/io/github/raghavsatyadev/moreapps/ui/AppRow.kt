@@ -10,8 +10,6 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.Apps
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItem
@@ -29,6 +27,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import io.github.raghavsatyadev.moreapps.model.AppDetails
+import io.github.raghavsatyadev.moreapps.resources.Res
+import io.github.raghavsatyadev.moreapps.resources.ic_apps
+import org.jetbrains.compose.resources.painterResource
 
 /** One app: icon in an expressive shape, name, description and rating. */
 @Composable
@@ -75,7 +76,7 @@ private fun AppIcon(app: AppDetails) {
     contentAlignment = Alignment.Center,
   ) {
     Icon(
-      Icons.Rounded.Apps,
+      painterResource(Res.drawable.ic_apps),
       contentDescription = null,
       tint = MaterialTheme.colorScheme.onSecondaryContainer,
     )

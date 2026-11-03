@@ -2,9 +2,6 @@
 
 package io.github.raghavsatyadev.moreapps.ui
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.OpenInNew
-import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -30,8 +27,11 @@ import io.github.raghavsatyadev.moreapps.model.UpdateDialogType
 import io.github.raghavsatyadev.moreapps.model.UpdatePrompt
 import io.github.raghavsatyadev.moreapps.model.isRedirect
 import io.github.raghavsatyadev.moreapps.resources.Res
+import io.github.raghavsatyadev.moreapps.resources.ic_open_in_new
+import io.github.raghavsatyadev.moreapps.resources.ic_system_update
 import io.github.raghavsatyadev.moreapps.resources.more_apps_later
 import io.github.raghavsatyadev.moreapps.resources.more_apps_update
+import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 
 /**
@@ -54,8 +54,10 @@ public fun UpdateDialog(prompt: UpdatePrompt, onDismiss: () -> Unit, openInStore
     properties = DialogProperties(dismissOnBackPress = !blocking, dismissOnClickOutside = !blocking),
     icon = {
       Icon(
-        if (prompt.type.isRedirect) Icons.AutoMirrored.Rounded.OpenInNew
-        else Icons.Rounded.SystemUpdate,
+        painterResource(
+          if (prompt.type.isRedirect) Res.drawable.ic_open_in_new
+          else Res.drawable.ic_system_update
+        ),
         contentDescription = null,
       )
     },

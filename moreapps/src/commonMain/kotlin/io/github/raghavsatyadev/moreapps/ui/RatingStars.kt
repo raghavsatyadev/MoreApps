@@ -2,10 +2,6 @@ package io.github.raghavsatyadev.moreapps.ui
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.size
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.StarHalf
-import androidx.compose.material.icons.rounded.Star
-import androidx.compose.material.icons.rounded.StarOutline
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -15,8 +11,12 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import io.github.raghavsatyadev.moreapps.resources.Res
+import io.github.raghavsatyadev.moreapps.resources.ic_star
+import io.github.raghavsatyadev.moreapps.resources.ic_star_filled
+import io.github.raghavsatyadev.moreapps.resources.ic_star_half
 import io.github.raghavsatyadev.moreapps.resources.more_apps_rating
 import kotlin.math.roundToInt
+import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 
 /** Five stars in half steps, read out as one "Rated x out of 5" label. */
@@ -29,12 +29,12 @@ internal fun RatingStars(rating: Double, modifier: Modifier = Modifier, starSize
       val filled = halves - index * 2
       val icon =
         when {
-          filled >= 2 -> Icons.Rounded.Star
-          filled == 1 -> Icons.AutoMirrored.Rounded.StarHalf
-          else -> Icons.Rounded.StarOutline
+          filled >= 2 -> Res.drawable.ic_star_filled
+          filled == 1 -> Res.drawable.ic_star_half
+          else -> Res.drawable.ic_star
         }
       Icon(
-        imageVector = icon,
+        painter = painterResource(icon),
         contentDescription = null,
         tint = MaterialTheme.colorScheme.tertiary,
         modifier = Modifier.size(starSize),

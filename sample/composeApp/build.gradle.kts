@@ -5,6 +5,7 @@ plugins {
   alias(libs.plugins.kotlin.multiplatform.library)
   alias(libs.plugins.compose.multiplatform)
   alias(libs.plugins.compose.compiler)
+  alias(libs.plugins.kotlin.serialization)
 }
 
 kotlin {
@@ -31,6 +32,9 @@ kotlin {
       implementation(libs.bundles.compose.mp)
       implementation(libs.lifecycle.runtime.compose.mp)
       implementation(libs.lifecycle.viewmodel.compose.mp)
+      implementation(libs.lifecycle.viewmodel.navigation3.mp)
+      implementation(libs.navigation3.ui.mp)
+      implementation(libs.kotlinx.serialization.json)
       implementation(libs.koin.core)
       implementation(libs.koin.compose.mp)
       implementation(libs.koin.compose.viewmodel.mp)
