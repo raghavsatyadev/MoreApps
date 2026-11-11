@@ -27,11 +27,11 @@ compileSdkMinor = "1"
 buildTools = "36.1.0"
 
 # Plugin versions
-agp = "9.6.0-alpha02"
+agp = "9.6.0-alpha03"
 # PIN: 2.5.0-Beta2 is newer, but a published library built with a pre-release Kotlin marks its
 # binaries as pre-release, and consumers on stable Kotlin cannot read them. Stay on newest stable.
-kotlin = "2.4.21"
-compose-multiplatform = "1.13.0-beta01"
+kotlin = "2.5.0-RC"
+compose-multiplatform = "1.13.0-beta02"
 maven-publish = "0.37.0"
 sonarqube = "7.5.0.8588"
 
