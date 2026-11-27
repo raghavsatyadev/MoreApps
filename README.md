@@ -166,6 +166,18 @@ Example file: [Resources/more_apps.json](Resources/more_apps.json)
 ./gradlew :sample:desktopApp:run
 ```
 
+# Support
+
+<a href="https://raghavsatyadev.github.io/donate/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raghavsatyadev.github.io/donate/card-dark.png">
+    <img src="https://raghavsatyadev.github.io/donate/card-light.png" width="720" alt="Support my work: pay with UPI to satyadev@goaxb">
+  </picture>
+</a>
+
+Click the card to pay, or copy the UPI ID: `satyadev@goaxb`
+<!-- Add when the profile is live: [GitHub Sponsors](https://github.com/sponsors/raghavsatyadev) -->
+
 # Licence
 
 Copyright 2026 Raghav Satyadev
