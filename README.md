@@ -7,7 +7,11 @@ new listing) from one JSON file you host anywhere.
 
 Built with Compose Multiplatform for **Android** and **Desktop (JVM)**.
 
-<img src="Resources/preview.png" width="30%" alt="More Apps dialog" />
+<p>
+  <img src="Resources/preview.png" width="30%" alt="More Apps dialog listing three apps with icons, descriptions and ratings" />
+  <img src="Resources/update-soft.png" width="30%" alt="Soft update dialog with Cancel and Update buttons" />
+  <img src="Resources/update-hard.png" width="30%" alt="Hard update dialog with only an Update button" />
+</p>
 
 # Setup
 
